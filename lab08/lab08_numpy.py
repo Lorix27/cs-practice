@@ -1,6 +1,6 @@
 import numpy as np
 
-# ===== Задание 1. Создание векторов и матриц =====
+#Задание 1
 hours = np.arange(0, 22, 3)
 line = np.linspace(0, 1, 5)
 zeros = np.zeros(6, dtype=int)
@@ -20,14 +20,14 @@ print(unknown_table)
 print("identity:")
 print(identity)
 
-# ===== Задание 2. Индексы и срезы в векторе =====
+#Задание 2
 print("третий элемент:", hours[2])
 print("последний элемент:", hours[-1])
 print("индексы 2–5:", hours[2:6])
 print("каждый второй:", hours[::2])
 print("в обратном порядке:", hours[::-1])
 
-# ===== Задание 3. Строки и столбцы таблицы =====
+#Задание 3
 temperatures = np.array([
     [12, 14, 13, 15],
     [11, 13, 16, 17],
@@ -45,7 +45,7 @@ print(temperatures[:2, 1:])
 print("центральный фрагмент 2×2:")
 print(temperatures[0:2, 1:3])
 
-# ===== Задание 4. Прямоугольные срезы =====
+#Задание 4
 matrix = np.arange(1, 26).reshape(5, 5)
 
 print("первые три строки:")
@@ -68,7 +68,7 @@ print("правый нижний блок 2×2:")
 print(matrix[-2:, -2:])
 print("shape:", matrix[-2:, -2:].shape)
 
-# ===== Задание 5. Изменение массива с помощью срезов =====
+#Задание 5
 vector = np.array([10, 20, 30, 40, 50])
 vector[1:4] = 0
 
@@ -93,7 +93,7 @@ print(changed_matrix)
 print("matrix:")
 print(matrix)
 
-# ===== Задание 6. Изменение формы =====
+#Задание 6
 numbers = np.arange(12)
 table = numbers.reshape(3, 4)
 transposed = table.T
