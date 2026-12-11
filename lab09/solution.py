@@ -17,8 +17,8 @@ def vector_report(values):
 
 def change_vector(values):
     a = np.asarray(values, dtype=float).copy()
-    a[2:5] = 99    # индексы 2, 3, 4
-    a[::2] = -1    # индексы 0, 2, 4, ...
+    a[2:5] = 99    
+    a[::2] = -1    
     return a.tolist()
 
 
